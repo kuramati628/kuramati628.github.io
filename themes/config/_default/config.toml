@@ -1,0 +1,11 @@
+theme = "blowfish"
+#baseURL = "https://???.github.io"　#←設定して
+locale = "ja"
+defaultContentLanguage = "ja"
+
+#記事にHTMLを書きたい人は下のコメントアウト外して
+#[markup]
+#  [markup.goldmark]
+#    [markup.goldmark.renderer]
+#      unsafe = true
+

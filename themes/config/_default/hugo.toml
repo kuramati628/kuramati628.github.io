@@ -1,12 +1,12 @@
-# -- Site Configuration --
-# Refer to the theme docs for more details about each of these parameters.
+# -- サイト設定 --
+# 各項目の詳細はテーマのドキュメントを参照してください。
 # https://blowfish.page/docs/getting-started/
 
-theme = "blowfish" # UNCOMMENT THIS LINE
+# theme = "blowfish" # テーマをここで指定する場合はコメントを外してください
 # baseURL = "https://your_domain.com/"
-defaultContentLanguage = "en"
+defaultContentLanguage = "ja"
 
-# pluralizeListTitles = "true" # hugo function useful for non-english languages, find out more in  https://gohugo.io/getting-started/configuration/#pluralizelisttitles
+# pluralizeListTitles = true # 英語以外の言語で一覧のタイトルを調整する場合に使用します: https://gohugo.io/getting-started/configuration/#pluralizelisttitles
 
 enableRobotsTXT = true
 summaryLength = 0
