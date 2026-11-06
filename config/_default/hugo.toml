@@ -2,7 +2,7 @@
 # 各項目の詳細はテーマのドキュメントを参照してください。
 # https://blowfish.page/docs/getting-started/
 
-theme = "blowfish" # テーマをここで指定する場合はコメントを外してください
+theme = "blowfish"
 # baseURL = "https://your_domain.com/"
 defaultContentLanguage = "ja"
 
