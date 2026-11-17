@@ -9,60 +9,44 @@
 # メニューは既定で名前順に並びます。weight を指定すると、
 # その値が小さい項目から順に表示されます。
 
-#[[main]]
-#  name = "ブログ"
-#  pageRef = "posts"
-#  weight = 10
+[[main]]
+  name = "ブログ"
+  pageRef = "posts"
+  weight = 10
 
-#[[main]]
-#  name = "親メニュー"
-#  weight = 20
+[[main]]
+  name = "親メニュー"
+  weight = 20
 
-#[[main]]
-#  name = "サブメニュー 1"
-#  parent = "親メニュー"
-#  pageRef = "posts"
-#  weight = 20
+[[main]]
+  name = "サブメニュー 1"
+  parent = "親メニュー"
+  pageRef = "posts"
+  weight = 20
 
-#[[main]]
-#  name = "サブメニュー 2"
-#  parent = "親メニュー"
-#  pageRef = "posts"
-#  weight = 20
+[[main]]
+  name = "サブメニュー 2"
+  parent = "親メニュー"
+  pageRef = "posts"
+  weight = 20
 
-#[[subnavigation]]
-#  name = "興味深いトピック"
-#  pageRef = "tags/interesting-topic"
-#  weight = 10
+[[subnavigation]]
+  name = "興味深いトピック"
+  pageRef = "tags/interesting-topic"
+  weight = 10
 
-#[[subnavigation]]
-#  name = "おすすめのカテゴリー"
-#  pre = "github"
-#  pageRef = "categories/awesome"
-#  weight = 20
+[[subnavigation]]
+  name = "おすすめのカテゴリー"
+  pre = "github"
+  pageRef = "categories/awesome"
+  weight = 20
 
-#[[main]]
-#  name = "カテゴリー"
-#  pageRef = "categories"
-#  weight = 20
+[[main]]
+  name = "カテゴリー"
+  pageRef = "categories"
+  weight = 20
 
-#[[main]]
-#  name = "タグ"
-#  pageRef = "tags"
-#  weight = 30
-
-
-# -- フッターメニュー --
-# フッターメニューはページ下部の著作権表示の直前に表示されます。
-# 上記のメインメニューと同じ方法で設定します。
-
-
-# [[footer]]
-#   name = "タグ"
-#   pageRef = "tags"
-#   weight = 10
-
-# [[footer]]
-#   name = "カテゴリー"
-#   pageRef = "categories"
-#   weight = 20
+[[main]]
+  name = "タグ"
+  pageRef = "tags"
+  weight = 30
