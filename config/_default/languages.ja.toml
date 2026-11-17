@@ -9,11 +9,6 @@ title = "Haruhi's Portfolio"
   isoCode = "ja"
   rtl = false
   dateFormat = "2006年1月2日"
-  # secondaryLogo = "img/secondary-logo.png"
-  # description = "私のウェブサイト"
-  # copyright = "© 2026 著作権所有"
-
-# config/_default/languages.ja.toml
 
 [params.author]
 name = "Haruhi's Portfolio"

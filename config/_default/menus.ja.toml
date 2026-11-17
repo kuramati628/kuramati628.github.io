@@ -10,40 +10,13 @@
 # その値が小さい項目から順に表示されます。
 
 [[main]]
-  name = "ブログ"
-  pageRef = "posts"
+  name = "About"
+  pageRef = "/"
   weight = 10
 
 [[main]]
-  name = "親メニュー"
-  weight = 20
-
-[[main]]
-  name = "サブメニュー 1"
-  parent = "親メニュー"
-  pageRef = "posts"
-  weight = 20
-
-[[main]]
-  name = "サブメニュー 2"
-  parent = "親メニュー"
-  pageRef = "posts"
-  weight = 20
-
-[[subnavigation]]
-  name = "興味深いトピック"
-  pageRef = "tags/interesting-topic"
-  weight = 10
-
-[[subnavigation]]
-  name = "おすすめのカテゴリー"
-  pre = "github"
-  pageRef = "categories/awesome"
-  weight = 20
-
-[[main]]
-  name = "カテゴリー"
-  pageRef = "categories"
+  name = "Artifacts"
+  pageRef = "/works"
   weight = 20
 
 [[main]]

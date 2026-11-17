@@ -5,7 +5,7 @@
 # https://blowfish.page/docs/configuration/#theme-parameters
 
 colorScheme = "blowfish"
-defaultAppearance = "light" # 選択肢: light（明るい表示）、dark（暗い表示）
+defaultAppearance = "dark" # 選択肢: light（明るい表示）、dark（暗い表示）
 autoSwitchAppearance = true
 
 enableA11y = false
