@@ -114,9 +114,9 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
   # externalLinkForceNewTab = false # false にすると外部リンクを同じタブで開きます（既定値: true）
 
 [list]
-  showHero = false
-  # featureImageHover = false # カードのサムネイルにマウスを重ねたとき、少し拡大します。
-  # heroStyle = "background" # 選択肢: basic, big, background, thumbAndBackground
+  showHero = true
+  featureImageHover = true
+  heroStyle = "background" # 選択肢: basic, big, background, thumbAndBackground
   layoutBackgroundBlur = true # heroStyle が background または thumbAndBackground の場合のみ使用
   # layoutBackgroundBlurStyle = "fade" # 選択肢: fade, classic。heroStyle が background の場合のみ使用
   layoutBackgroundHeaderSpace = true # heroStyle が background の場合のみ使用
@@ -127,8 +127,8 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
   showTableOfContents = false
   showCards = false
   orderByWeight = false
-  groupByYear = true
-  cardView = false
+  groupByYear = false
+  cardView = true
   cardViewScreenWidth = false
   constrainItemsWidth = false
 

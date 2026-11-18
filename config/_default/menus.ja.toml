@@ -18,8 +18,3 @@
   name = "Artifacts"
   pageRef = "/works"
   weight = 20
-
-[[main]]
-  name = "タグ"
-  pageRef = "tags"
-  weight = 30

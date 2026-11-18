@@ -13,7 +13,7 @@ title = "Haruhi's Portfolio"
 [params.author]
 name = "Haruhi's Portfolio"
 image = "img/icon.webp"
-headline = "創作の間に生活する人"
+headline = ""
 links = [
   { github = "https://github.com/kuramati628" }
 ]
