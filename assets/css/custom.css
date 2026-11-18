@@ -1,0 +1,9 @@
+/* カードのホバー効果 */
+.article-link--card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.article-link--card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgb(0 0 0 / 0.2);
+}
