@@ -15,6 +15,5 @@ name = "Haruhi's Portfolio"
 image = "img/icon.webp"
 headline = ""
 links = [
-  { github = "https://github.com/kuramati628" },
-  { atcoder = "https://atcoder.jp/users/haruhi234" }
+  { github = "https://github.com/kuramati628" }
 ]
